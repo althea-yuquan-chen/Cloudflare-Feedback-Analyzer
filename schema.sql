@@ -1,0 +1,11 @@
+
+DROP TABLE IF EXISTS feedbacks;
+
+CREATE TABLE feedbacks (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  content TEXT NOT NULL,
+  sentiment TEXT,
+  source TEXT DEFAULT 'Web-UI',
+  category TEXT DEFAULT 'General',
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
